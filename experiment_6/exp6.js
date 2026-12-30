@@ -15,7 +15,7 @@ app.get(['/', '/home'], (req, res) => {
         res.send(data);
     });
 });
-
+      
 // About route
 app.get('/about', (req, res) => {
     fs.readFile(path.join(__dirname, 'about.html'), 'utf8', (err, data) => {
